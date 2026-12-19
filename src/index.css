@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --color-paper: #faf6f5;
+  --color-ink: #090446;
+  --color-muted: #635c57;
+  --color-line: #e7d8d5;
+  --color-brand: #090446;
+  --color-brand-dark: #060331;
+  --color-heart: #905c60;
+  --color-taupe: #a89994;
+}
+
+body { @apply bg-paper text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+.input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm outline-none focus:border-brand; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark disabled:opacity-60 disabled:cursor-not-allowed; }
+.btn-ghost { @apply inline-flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm font-medium text-muted transition hover:bg-paper hover:text-ink; }
+.card { @apply rounded-xl border border-line bg-white; }
+.field-error { @apply mt-1 text-xs text-heart; }
